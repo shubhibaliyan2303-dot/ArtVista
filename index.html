@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10100e">
+    <meta name="description" content="ArtVista — Explore human creativity across cultures, centuries and continents.">
+
+    <title>ArtVista — The World Is Your Museum</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- GRAND ENTRANCE -->
+
+    <div id="entrance" class="entrance">
+        <div class="entrance-decoration" aria-hidden="true"></div>
+
+        <div class="entrance-content">
+            <p class="eyebrow">An invitation to discover</p>
+
+            <h1>Art<span>Vista</span></h1>
+
+            <div class="gold-line"></div>
+
+            <p class="entrance-subtitle">
+                Humanity. History. Imagination.
+            </p>
+
+            <p class="entrance-description">
+                Across centuries and continents,
+                every masterpiece has a story.
+                Come discover yours.
+            </p>
+
+            <button id="enter-museum" class="primary-button">
+                Enter the Museum
+                <span aria-hidden="true">↗</span>
+            </button>
+        </div>
+
+        <div class="entrance-footer">
+            <span>THE WORLD IS YOUR MUSEUM</span>
+            <span>EST. 2026</span>
+        </div>
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <a href="#home" class="logo">
+            Art<span>Vista</span>
+        </a>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#atlas">Atlas</a>
+            <a href="#timeline">Time Travel</a>
+            <a href="#emotions">Discover</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button id="theme-toggle"
+                    class="icon-button"
+                    aria-label="Switch colour theme">
+                ◐
+            </button>
+
+            <button id="museum-button"
+                    class="museum-button">
+                My Museum
+                <span id="favorite-count">0</span>
+            </button>
+
+            <button id="menu-toggle"
+                    class="icon-button mobile-menu"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main id="main">
+
+        <!-- CINEMATIC HERO -->
+
+        <section id="home" class="hero">
+
+            <div id="hero-artwork" class="hero-artwork"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    A museum without borders
+                </p>
+
+                <h2>
+                    Art belongs<br>
+                    <em>to everyone.</em>
+                </h2>
+
+                <p class="hero-description">
+                    Journey through the imagination of humanity.
+                    Discover cultures, explore centuries and find
+                    the art that speaks to you.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#atlas" class="primary-button">
+                        Begin Your Journey ↗
+                    </a>
+
+                    <button id="surprise-button"
+                            class="outline-button">
+                        Surprise Me
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="hero-caption">
+                <span class="eyebrow">Featured masterpiece</span>
+                <h3 id="hero-title">A world of creativity</h3>
+                <p id="hero-artist">Discover the collection</p>
+            </div>
+
+            <a href="#manifesto" class="scroll-indicator">
+                Scroll to discover ↓
+            </a>
+
+        </section>
+
+
+        <!-- MUSEUM MANIFESTO -->
+
+        <section id="manifesto" class="manifesto section">
+
+            <span class="section-number">01 / OUR PHILOSOPHY</span>
+
+            <h2>
+                Art is not confined<br>
+                to <em>four walls.</em>
+            </h2>
+
+            <p>
+                ArtVista brings together stories of human creativity
+                from different cultures and historical periods.
+                Explore beyond borders, discover new perspectives
+                and build a museum that is uniquely yours.
+            </p>
+
+            <div class="manifesto-stats">
+
+                <div>
+                    <strong>01</strong>
+                    <span>Shared humanity</span>
+                </div>
+
+                <div>
+                    <strong>∞</strong>
+                    <span>Ways to discover</span>
+                </div>
+
+                <div>
+                    <strong>0</strong>
+                    <span>Physical boundaries</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ART ATLAS -->
+
+        <section id="atlas" class="section atlas-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">02 / ART ATLAS</span>
+                    <h2>Beyond <em>borders.</em></h2>
+                </div>
+
+                <p>
+                    Every culture tells a different story.
+                    Choose a region and begin exploring.
+                </p>
+
+            </div>
+
+            <div id="atlas-map"
+                 class="atlas-map"
+                 aria-label="Geographical art exploration">
+            </div>
+
+            <div id="region-grid" class="region-grid"></div>
+
+            <p class="small-note">
+                Regional collections are based on available
+                museum records and cultural metadata.
+            </p>
+
+        </section>
+
+
+        <!-- TIME MACHINE -->
+
+        <section id="timeline" class="section timeline-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">03 / TIME MACHINE</span>
+                    <h2>Across <em>centuries.</em></h2>
+                </div>
+
+                <p>
+                    Travel through the history of human creativity.
+                </p>
+
+            </div>
+
+            <div class="timeline-experience">
+
+                <div id="timeline-image" class="timeline-image"></div>
+
+                <div class="timeline-content">
+
+                    <span id="era-year" class="era-year">
+                        3000 BCE
+                    </span>
+
+                    <h3 id="era-title">Ancient Worlds</h3>
+
+                    <p id="era-description">
+                        Discover the artistic traditions of
+                        early civilizations.
+                    </p>
+
+                    <button id="explore-era" class="outline-button">
+                        Explore this era ↗
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-controls">
+
+                <label for="era-slider">
+                    Travel through time
+                </label>
+
+                <input type="range"
+                       id="era-slider"
+                       min="0"
+                       max="6"
+                       value="0"
+                       step="1">
+
+                <div class="timeline-labels">
+                    <span>Ancient</span>
+                    <span>Medieval</span>
+                    <span>Early Modern</span>
+                    <span>Modern</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EMOTION GALLERY -->
+
+        <section id="emotions" class="section emotion-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">04 / EMOTION GALLERY</span>
+                    <h2>Art that <em>speaks.</em></h2>
+                </div>
+
+                <p>
+                    You don't need to know an artist's name
+                    to discover something meaningful.
+                </p>
+
+            </div>
+
+            <div id="emotion-grid" class="emotion-grid"></div>
+
+        </section>
+
+
+        <!-- COLOUR DISCOVERY -->
+
+        <section id="colours" class="section colour-section">
+
+            <span class="section-number">05 / CHROMATIC UNIVERSE</span>
+
+            <h2>Discover through <em>colour.</em></h2>
+
+            <p>
+                Choose a colour to explore curated artistic themes.
+            </p>
+
+            <div id="colour-palette" class="colour-palette"></div>
+
+            <p id="colour-description" class="small-note">
+                Every colour tells a different story.
+            </p>
+
+        </section>
+
+
+        <!-- GLOBAL ART GALLERY -->
+
+        <section id="gallery" class="section gallery-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">06 / GLOBAL DISCOVERY</span>
+                    <h2>Find your <em>masterpiece.</em></h2>
+                </div>
+
+                <p>
+                    Search museum collections and discover
+                    artworks from around the world.
+                </p>
+
+            </div>
+
+            <form id="search-form" class="search-form">
+
+                <label for="search-input" class="sr-only">
+                    Search artworks
+                </label>
+
+                <input type="search"
+                       id="search-input"
+                       placeholder="Search Monet, Indian art, landscapes..."
+                       autocomplete="off">
+
+                <button type="submit" class="primary-button">
+                    Explore ↗
+                </button>
+
+            </form>
+
+            <div class="gallery-filters">
+
+                <label>
+                    Region
+                    <select id="region-filter">
+                        <option value="">All regions</option>
+                        <option value="India">Indian</option>
+                        <option value="China">Chinese</option>
+                        <option value="Japan">Japanese</option>
+                        <option value="Africa">African</option>
+                        <option value="Europe">European</option>
+                        <option value="Egypt">Egyptian</option>
+                        <option value="Persia">Persian</option>
+                        <option value="America">American</option>
+                        <option value="Oceania">Oceanian</option>
+                    </select>
+                </label>
+
+                <label>
+                    Art form
+                    <select id="type-filter">
+                        <option value="">All art forms</option>
+                        <option value="painting">Paintings</option>
+                        <option value="sculpture">Sculptures</option>
+                        <option value="drawing">Drawings</option>
+                        <option value="print">Prints</option>
+                        <option value="photograph">Photography</option>
+                        <option value="textile">Textiles</option>
+                        <option value="ceramic">Ceramics</option>
+                    </select>
+                </label>
+
+                <label>
+                    Collection
+                    <select id="source-filter">
+                        <option value="all">All collections</option>
+                        <option value="met">The Met</option>
+                        <option value="commons">Wikimedia Commons</option>
+                    </select>
+                </label>
+
+                <button id="reset-filters" class="text-button">
+                    Reset filters
+                </button>
+
+            </div>
+
+            <div class="gallery-toolbar">
+                <p id="result-count"></p>
+                <button id="gallery-mode" class="text-button">
+                    Gallery mode ⛶
+                </button>
+            </div>
+
+            <div id="gallery-status"
+                 role="status"
+                 aria-live="polite">
+            </div>
+
+            <div id="artwork-grid" class="artwork-grid"></div>
+
+            <div class="load-more-container">
+                <button id="load-more" class="outline-button">
+                    Discover More ↓
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- ART DNA -->
+
+        <section id="art-dna" class="section dna-section">
+
+            <span class="section-number">07 / ART DNA</span>
+
+            <h2>Your artistic <em>identity.</em></h2>
+
+            <p>
+                The artworks you save reveal patterns in your
+                artistic preferences. Discover your favourite
+                cultures, styles and themes.
+            </p>
+
+            <div id="dna-result" class="dna-result">
+
+                <div class="dna-placeholder">
+                    <span class="dna-symbol">✳</span>
+                    <h3>Your story is waiting.</h3>
+                    <p>Save artworks to discover your Art DNA.</p>
+                </div>
+
+            </div>
+
+            <a href="#gallery" class="outline-button">
+                Discover artworks ↗
+            </a>
+
+        </section>
+
+
+        <!-- MUSEUM PASSPORT -->
+
+        <section id="passport" class="section passport-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">08 / MUSEUM PASSPORT</span>
+                    <h2>A journey <em>worth keeping.</em></h2>
+                </div>
+
+                <p>
+                    Collect digital stamps as you explore
+                    different artistic cultures.
+                </p>
+
+            </div>
+
+            <div id="passport-stamps" class="passport-stamps"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div>
+                <a href="#home" class="footer-logo">
+                    Art<span>Vista</span>
+                </a>
+
+                <p>The world is your museum.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#atlas">Explore cultures</a>
+                <a href="#timeline">Travel through time</a>
+                <a href="#gallery">Discover artworks</a>
+                <a href="#art-dna">Your Art DNA</a>
+            </div>
+
+            <div class="footer-links">
+
+                <span>Artwork sources</span>
+
+                <a href="https://www.metmuseum.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    The Metropolitan Museum of Art ↗
+                </a>
+
+                <a href="https://commons.wikimedia.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Wikimedia Commons ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 ArtVista</span>
+            <span>An independent educational project.</span>
+        </div>
+
+    </footer>
+
+
+    <!-- IMMERSIVE ARTWORK VIEWER -->
+
+    <dialog id="artwork-modal" class="artwork-modal">
+
+        <button id="close-artwork"
+                class="close-button"
+                aria-label="Close artwork viewer">
+            ×
+        </button>
+
+        <div class="viewer-layout">
+
+            <div class="viewer-image-container">
+
+                <img id="viewer-image" alt="">
+
+                <div class="zoom-controls">
+                    <button id="zoom-out" aria-label="Zoom out">−</button>
+                    <button id="zoom-reset">100%</button>
+                    <button id="zoom-in" aria-label="Zoom in">+</button>
+                </div>
+
+            </div>
+
+            <div class="viewer-details">
+
+                <p id="viewer-source" class="eyebrow"></p>
+
+                <h2 id="viewer-title"></h2>
+                <h3 id="viewer-artist"></h3>
+                <p id="viewer-date"></p>
+
+                <div class="gold-line"></div>
+
+                <p id="viewer-description"></p>
+
+                <dl id="viewer-metadata"></dl>
+
+                <div class="viewer-actions">
+
+                    <button id="save-artwork" class="primary-button">
+                        ♡ Save to My Museum
+                    </button>
+
+                    <button id="compare-artwork" class="outline-button">
+                        Compare
+                    </button>
+
+                </div>
+
+                <a id="viewer-original"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View original museum record ↗
+                </a>
+
+                <p id="viewer-license" class="small-note"></p>
+
+            </div>
+
+        </div>
+
+        <div class="related-section">
+            <h3>Art Connections</h3>
+            <div id="related-artworks"></div>
+        </div>
+
+    </dialog>
+
+
+    <!-- PERSONAL MUSEUM -->
+
+    <dialog id="personal-museum" class="personal-museum">
+
+        <button id="close-museum"
+                class="close-button"
+                aria-label="Close personal museum">
+            ×
+        </button>
+
+        <span class="eyebrow">Your personal collection</span>
+
+        <h2>My <em>Museum.</em></h2>
+
+        <p>
+            A collection of artworks that speak to you.
+        </p>
+
+        <div id="personal-collection" class="artwork-grid"></div>
+
+    </dialog>
+
+
+    <!-- MASTERPIECE COMPARISON -->
+
+    <dialog id="comparison-modal" class="comparison-modal">
+
+        <button id="close-comparison"
+                class="close-button"
+                aria-label="Close comparison">
+            ×
+        </button>
+
+        <span class="eyebrow">Masterpiece Studio</span>
+
+        <h2>Art in <em>conversation.</em></h2>
+
+        <div id="comparison-grid" class="comparison-grid"></div>
+
+    </dialog>
+
+
+    <!-- NOTIFICATIONS -->
+
+    <div id="toast"
+         class="toast"
+         role="status"
+         aria-live="polite">
+    </div>
+
+    <button id="back-to-top"
+            class="back-to-top"
+            aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT MODULES -->
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
